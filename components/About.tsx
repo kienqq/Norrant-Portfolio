@@ -34,7 +34,7 @@ const milestones: Milestone[] = [
     year: "2025",
     title: "Lean Six Sigma — first real project",
     description:
-      "Led a DMAIC project at a garment manufacturer. Narrowed 8 suspected causes to 2 verified root causes with Minitab. Reduced rework by 33%.",
+      "Analyzed real garment production data in a DMAIC project. Shortlisted 2 of 8 suspected causes with Minitab and proposed a control plan with a projected 67% rework reduction.",
     tags: ["Minitab", "DMAIC", "Regression"],
     accent: "#10b981",
   },
@@ -110,7 +110,7 @@ export default function About() {
         </div>
         <div className="flex items-center gap-2.5">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-          Open to internship — 2025/2026
+          Open to internships
         </div>
         <div className="flex items-center gap-2.5">
           <span className="w-1.5 h-1.5 rounded-full bg-[#c0c0d0]" />

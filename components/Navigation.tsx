@@ -57,7 +57,7 @@ export default function Navigation() {
   const links = [
     { label: "Work", href: "#work", id: "work" },
     { label: "About", href: "#about", id: "about" },
-    { label: "Interview", href: "/interview", id: "interview", external: true },
+    { label: "Interview", href: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/interview/`, id: "interview", external: true },
   ];
 
   return (

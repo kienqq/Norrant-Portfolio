@@ -46,42 +46,42 @@ export const projects: Project[] = [
     tags: ["Minitab", "Six Sigma", "Regression"],
     year: "2025",
     description:
-      "Root cause analysis and process optimization for a garment manufacturing bottleneck — 33% rework rate reduction.",
+      "Root cause analysis and improvement proposal for a garment production bottleneck — projected 67% rework reduction (simulated).",
     color: "#0d1a14",
     accent: "#10b981",
     image: assetPath("/images/lean-thumbnail.png"),
     size: "large",
     details: {
       overview:
-        "Applied DMAIC methodology to identify and eliminate the root cause of rework at a critical bottleneck stage in garment production. Used statistical tools to move from symptom to verified root cause before implementing any fix.",
+        "Applied DMAIC to study rework at a bottleneck stage in garment production. Baseline data is real; the after-improvement results are simulated to estimate the effect of the proposed changes, and were not measured in a factory.",
       approach: [
         "Scoped the problem to the bottleneck stage; collected 30-day rework and process time data across operators and shifts.",
-        "Narrowed from 8 suspected causes to 2 root causes using Regression Analysis and 5M Fishbone diagrams in Minitab.",
-        "Validated the control plan over a 2-week pilot, confirmed stability, then handed off to the production team.",
+        "Shortlisted 2 of 8 suspected causes using Regression Analysis and 5M Fishbone diagrams in Minitab.",
+        "Proposed a standardized work method and control plan, then compared baseline data with simulated after-improvement data.",
       ],
       bullets: [
-        "Pinpointed root causes of rework at the critical bottleneck stage by running Regression Analysis, 5 Whys, and 5M Fishbone diagrams on Garment Perfection and Process Time datasets in Minitab.",
-        "Reduced rework rate by 33% by standardizing the bottleneck stage and piloting a control plan validated for stability before handoff.",
+        "Analyzed possible causes of rework at the bottleneck stage by running Regression Analysis, 5 Whys, and 5M Fishbone diagrams on Garment Perfection and Process Time datasets in Minitab.",
+        "Projected a 67% reduction in rework, from 14.98% to 5%, by proposing a standardized bottleneck stage and control plan.",
       ],
       stack: ["Minitab", "DMAIC", "Regression Analysis", "Fishbone Diagram", "5 Whys"],
-      outcome: "33% rework rate reduction",
+      outcome: "Projected 67% rework reduction (14.98% → 5%, simulated)",
       status: "complete",
       gallery: [
         {
           src: assetPath("/images/lean-regression.png"),
-          caption: "Regression Analysis (Minitab) — Fitted Line Plots showing the relationship between Process Time and two sub-steps (Placing shirt on table, Folding shirt). Used to narrow root causes from 8 suspects to 2 confirmed drivers.",
+          caption: "Regression Analysis (Minitab) — Fitted Line Plots showing the relationship between Process Time and two sub-steps (Placing shirt on table, Folding shirt). R² is low (2.3% and 0.7%), so neither step explains process time on its own; the result was read alongside the other root-cause tools.",
         },
         {
           src: assetPath("/images/lean-hypothesis.png"),
-          caption: "Hypothesis Testing — Before vs. After histograms of Total Process Time. p-value = 0.000 confirms the improvement is statistically significant, not random variation.",
+          caption: "Hypothesis Testing — Histograms of Total Process Time: real baseline (n = 1,962) vs. simulated after-improvement data (n = 2,000). The test describes the projected scenario, not a measured factory result.",
         },
         {
           src: assetPath("/images/lean-results.png"),
-          caption: "Evaluation Results — Rework rate dropped from 14.88% to 5% (67% reduction), cycle time reduced from 51.97s to 29.79s. All 5 improvement criteria met or exceeded target.",
+          caption: "Projected Results — Rework from 14.98% to 5% (67% reduction) and mean process time from 51.97s to 29.79s. After-improvement values are simulated.",
         },
         {
           src: assetPath("/images/lean-control-chart.png"),
-          caption: "Process Control Chart (I-MR) — Rework data after improvement. Majority of points = 0 (no redo), occasional spikes are Special Cause events. Confirms the process is now statistically controlled.",
+          caption: "Control Chart (I-MR) — Simulated rework time after improvement. Most points are 0 (no redo); the spikes beyond the control limits are redo events that a control plan would need to flag and investigate.",
         },
       ],
     },
@@ -240,7 +240,7 @@ export const projects: Project[] = [
     title: "USAID Global Health Supply Chain Analysis",
     category: "Supply Chain Analytics",
     tags: ["Python", "Pandas", "Logistics Audit"],
-    year: "2025",
+    year: "2026",
     description:
       "Global health logistics audit across 7,020 international deliveries — shipment lineage consolidation, air vs. truck overlap matching, and retrospective audit simulation.",
     color: "#0a192f",
@@ -249,20 +249,20 @@ export const projects: Project[] = [
     size: "large",
     details: {
       overview:
-        "Comprehensive logistics performance audit on historical ARV medicine and test kit shipments from the USAID Supply Chain Management System (SCMS). Reconstructed document lineage from 10,324 line items into 7,020 verified shipments, audited transit delay burdens across 43 countries, resolved freight mode confounding, and empirically evaluated audit priority rules via retrospective pilot simulation.",
+        "Independent analysis of public, historical ARV medicine and test kit shipments from the USAID Supply Chain Management System (SCMS). Reconstructed document lineage from 10,324 line items into 7,020 verified shipments, compared delivery delay burden across 43 countries, checked how shipment mix affects the Air/Truck comparison, and tested review-priority rules in a retrospective simulation. Not work performed for USAID.",
       approach: [
-        "Consolidated line-item data into 7,020 clean ASN/DN shipment batches; audited missingness mechanisms in freight cost reporting (88.2% numerical coverage).",
-        "Ranked country delay burden using a 30-day cap per delivery to prevent extreme outlier distortion; identified top 3 countries driving 42.4% of total delay days.",
-        "Uncovered Simpson's paradox in transportation modes: crude delay rate showed Truck (20.6%) higher than Air (8.5%), but exact cell matching on comparable lanes reversed the gap (Air 16.1% vs. Truck 14.1%).",
+        "Consolidated line-item data into 7,020 clean ASN/DN shipment batches; checked completeness of freight cost reporting (88.2% numerical coverage).",
+        "Ranked country delay burden using a 30-day cap per delivery to prevent extreme outlier distortion; identified 3 countries accounting for 42.4% of capped delay days.",
+        "Uncovered Simpson's paradox in transportation modes: crude delay rate showed Truck (20.6%) higher than Air (8.5%), but standardizing within comparable country, product, sourcing and year groups reversed the gap (Air 16.1% vs. Truck 14.1%).",
         "Simulated 10% sampling review policies across 1,000 seeds on 928 test shipments to benchmark historical priority heuristics against uniform random auditing.",
       ],
       bullets: [
-        "Identified top 3 destination countries accounting for 42.4% of total shipment delay days across 7,020 deliveries by consolidating raw order lines into shipment records and tracking delay metrics in Python.",
-        "Uncovered hidden shipment delay trends between Air and Road transport by cleaning and grouping delivery data across product categories, fulfillment modes, and years.",
-        "Evaluated order review strategies across 928 test shipments by simulating priority rules against random selection to support realistic logistics audit planning.",
+        "Identified 3 destination countries accounting for 42.4% of delay days (capped at 30 per record) across 7,020 delivery records by consolidating raw order lines and tracking delay metrics in Python.",
+        "Compared Air and Truck delay rates within similar country, product, sourcing and year groups to show how shipment mix changes the result.",
+        "Tested review-priority rules on 928 historical records against random selection; the priority rule did not perform better, so it was not recommended for automatic use.",
       ],
       stack: ["Python", "Pandas", "NumPy", "Statistical Audit", "Logistics KPI Design", "Wilson Score Intervals"],
-      outcome: "7,020 deliveries audited · 42.4% delay burden in top 3 countries · 25 comparable transport cells identified",
+      outcome: "7,020 deliveries audited · 42.4% of capped delay burden in 3 countries · 25 comparable transport cells identified",
       status: "complete",
       gallery: [
         {
@@ -271,15 +271,15 @@ export const projects: Project[] = [
         },
         {
           src: assetPath("/images/usaid-country-burden.png"),
-          caption: "Country Delay Burden (Capped at 30 days/shipment) — Pareto distribution of historical delay impact across destination countries: South Africa, Nigeria, and Mozambique represent the primary investigation backlog.",
+          caption: "Country Delay Burden (Capped at 30 days/shipment) — Pareto distribution of historical delay impact across destination countries: South Africa, Nigeria, and Mozambique carry the largest historical burden.",
         },
         {
           src: assetPath("/images/usaid-air-truck.png"),
-          caption: "Air vs. Truck Delay Rate Comparison — Crude rate (Air 8.5% vs. Truck 20.6%) contrasted against exact matched overlap cells (Air 16.1% vs. Truck 14.1%), illustrating structural lane and product confounding.",
+          caption: "Air vs. Truck Delay Rate Comparison — Crude rate (Air 8.5% vs. Truck 20.6%) next to standardized rates in 25 comparable groups (Air 16.1% vs. Truck 14.1%), showing the effect of shipment mix.",
         },
         {
           src: assetPath("/images/usaid-pilot-result.png"),
-          caption: "Retrospective Pilot Simulation (1,000 Seeds) — Benchmarking historical burden priority against random sampling on 928 completed shipments; demonstrates temporal risk shifts across calendar years.",
+          caption: "Retrospective Pilot Simulation (1,000 Seeds) — Benchmarking historical burden priority against random sampling on 928 completed shipments; the priority rule found no severe delays, while random selection found about 4.5 on average.",
         },
       ],
       sections: [
@@ -287,9 +287,9 @@ export const projects: Project[] = [
           title: "Supply Chain Problem & Lineage Audit",
           bullets: [
             "Raw SCMS dataset contained 10,324 line items mapped across 6,233 PO/SO codes and 7,030 ASN/DN batches. Order lines shared single freight charges and customs declarations at the batch level.",
-            "Enforced strict document lineage: designated First Line items for batch freight/weight allocation while summing commodity value across sub-lines, ensuring zero double-counting.",
+            "Enforced strict document lineage: designated First Line items for batch freight/weight allocation while summing commodity value across sub-lines, to avoid double-counting.",
             "Flagged 10 inconsistent shipments with conflicting delivery dates across lines, removing them from KPI calculations into a dedicated discrepancy log.",
-            "Freight cost analysis revealed non-random missingness: 593 shipments had freight included in commodity price and 239 were invoiced separately, proving that imputing zeroes would bias logistics economics.",
+            "Freight was not reported as a number for 832 records: 593 had freight included in commodity price and 239 were invoiced separately. These were kept as separate statuses instead of being filled with zero.",
           ],
         },
         {
@@ -298,8 +298,8 @@ export const projects: Project[] = [
             headers: ["Logistics Metric", "Audited Scope", "Empirical Value", "Operational Implication"],
             rows: [
               ["Network Scope", "Clean Deliveries", "7,020 ASN/DN", "10 excluded due to cross-line date discrepancies"],
-              ["Base Late Rate", "Delivered > Scheduled", "11.37% (798 orders)", "Median delay: 12.0 days; 90th percentile: 49.0 days"],
-              ["Severe Delays", "Delay ≥ 30 Days", "166 deliveries", "Concentrated primarily in southern African distribution corridors"],
+              ["Base Late Rate", "Delivered > Scheduled", "11.37% (798 records)", "Median delay: 12.0 days; 90th percentile: 49.0 days"],
+              ["Severe Delays", "Delay ≥ 30 Days", "166 deliveries", "South Africa accounts for 58 of 166"],
               ["Delay Burden Cap", "Sum min(Delay, 30d)", "11,344 days", "Mitigates outlier leverage (raw delay sum: 15,896 days)"],
               ["Freight Reporting", "Valid Numeric Freight", "88.17% coverage", "$68.8M recorded freight; excludes separate billing channels"],
               ["Lead Time (Direct)", "PO Sent → Delivered", "Median 98.0 days", "P90 of 214 days; requires buffer planning for direct drop lanes"],
@@ -311,8 +311,8 @@ export const projects: Project[] = [
           bullets: [
             "Crude aggregate statistics suggested Truck deliveries had more than double the delay rate of Air shipments (20.6% vs. 8.5%).",
             "Constructed a 4-dimensional stratification matrix (Country × Product Group × Fulfillment Channel × Delivered Year) with a minimum threshold of n ≥ 5 shipments per mode.",
-            "Identified 25 strictly comparable overlap cells (538 Air shipments, 568 Truck shipments). On identical shipping lanes, standardized delay rates reversed to Air 16.1% vs. Truck 14.1%.",
-            "Proved that crude mode comparisons were confounded by lane difficulty and emergency expediting rather than intrinsic carrier reliability, protecting operations from costly unwarranted mode shifts.",
+            "Identified 25 strictly comparable overlap cells (538 Air shipments, 568 Truck shipments). Within these groups, standardized delay rates reversed to Air 16.1% vs. Truck 14.1%.",
+            "The crude comparison therefore reflects shipment mix as well as mode. The overlap is narrow and urgency and route are not recorded, so the data does not support recommending a mode change.",
           ],
         },
         {
@@ -320,8 +320,8 @@ export const projects: Project[] = [
           bullets: [
             "Evaluated the operational risk of using historical performance rankings to guide annual audit inspections (budgeted at 10% of completed deliveries, or ~92 shipments).",
             "Tested on 928 shipments from 2014 against a 5,507-shipment training history (2006–2013) across 1,000 Monte Carlo seeds with strict temporal isolation.",
-            "Empirical finding: Historical burden priority achieved 0.0% severe delay recall in 2014 because severe bottlenecks shifted from historic leaders (South Africa) to newly congested regional corridors.",
-            "Demonstrated the operational necessity of combining dynamic leading indicators with static historical rankings rather than relying solely on past scorecard leaders.",
+            "Empirical finding: Historical burden priority achieved 0.0% severe delay recall in 2014 because the top-ranked countries (South Africa, Nigeria) had no severe delays among that year's test records.",
+            "Conclusion: historical rankings help decide where to look into past records, but should not automatically select records in a later period.",
           ],
         },
       ],
@@ -332,59 +332,59 @@ export const projects: Project[] = [
     title: "DataCo On-Time Delivery Risk Detection",
     category: "Machine Learning & Ops",
     tags: ["Python", "TimeSeriesSplit", "Risk Modeling"],
-    year: "2025",
+    year: "2026",
     description:
-      "Pre-dispatch late delivery risk detection across 62,897 supply chain orders — strict temporal validation, zero feature leakage, and cost-weighted operational dispatch thresholds.",
+      "Team project on late-delivery risk across 62,897 orders — my part was the tree-based models and their interpretation.",
     color: "#0f172a",
     accent: "#818cf8",
     image: assetPath("/images/dataco-thumbnail.svg"),
     size: "small",
     details: {
       overview:
-        "Engineered a pre-dispatch risk classification model to identify delayed orders before warehouse release across 62,897 non-cancelled commercial supply chain transactions. Audited 53 raw attributes to eliminate transit-derived feature leakage, enforced expanding-window time series validation, and mapped decision thresholds to asymmetric operational penalty ratios.",
+        "Course team project (ME3297, HCMUT) on whether late orders can be flagged at order release, using the public DataCo dataset. Six models were compared with business-rule baselines on a later time period. I led the tree models and their interpretation; teammates led data preparation, validation design, the cost model and the other models.",
       approach: [
-        "Audited 53 tabular fields to eliminate post-dispatch data leakage (e.g., transit duration and post-shipment logs), restricting predictors strictly to pre-dispatch order attributes.",
-        "Focused classification on high-volume Standard Class shipments (57.3% base delay rate) where carrier interventions yield actionable dispatch routing flexibility.",
-        "Implemented out-of-time TimeSeriesSplit validation across chronologically ordered batches, preventing future data leakage common in randomized k-fold splits.",
-        "Calibrated dispatch decision thresholds under asymmetric business loss functions (penalizing missed late deliveries 5x to 10x higher than false alarm expedited checks).",
+        "Trained decision tree, random forest and gradient boosting models on 28 order-level features known at order release (my part).",
+        "Read the tree splits and permutation importance to explain what drives the predictions (my part).",
+        "The team trained on 49,826 earlier orders and tested once on 13,071 later orders, with 5 time-ordered validation folds.",
+        "The team compared flagging policies under assumed costs of late orders and false alarms.",
       ],
       bullets: [
-        "Flagged potential late delivery orders before warehouse dispatch across 62,897 orders by building a classification model focused on high-volume Standard Class shipments.",
-        "Ensured data integrity and realistic predictions across 53 fields by removing post-delivery information and applying time-based train-test validation.",
-        "Selected practical decision thresholds for dispatch teams by balancing the cost of missed late orders against the operational cost of false alarms.",
+        "Compared decision tree, random forest and gradient boosting models with business-rule baselines in a team project covering 62,897 valid orders.",
+        "Explained that shipping mode and order hour carry almost all of the predictive signal, using tree splits and permutation importance.",
+        "Found that a simple lookup table performed as well as the best tree model, which supported the team's recommendation to use the simpler rule.",
       ],
-      stack: ["Python", "Scikit-Learn", "Feature Engineering", "TimeSeriesSplit", "Cost-Sensitive Learning", "Supply Chain Risk"],
-      outcome: "62,897 orders analyzed · 0 post-dispatch data leakage · 5x-10x asymmetric penalty cost curve mapped",
+      stack: ["Python", "scikit-learn", "Decision Tree", "Random Forest", "Gradient Boosting", "Permutation Importance"],
+      outcome: "Decision tree PR-AUC 0.861 on later orders · lookup table 0.859 · team recommended the simpler lookup table",
       status: "complete",
       sections: [
         {
-          title: "Operational Problem & Pre-Dispatch Boundary",
+          title: "Problem & Data",
           bullets: [
-            "Commercial supply chain operations require intervening before shipments leave the warehouse dock; predictions made after handover cannot be mitigated.",
-            "Mendeley DataCo dataset contains 180,519 order-item records (62,897 orders after filtering cancelled and invalid records). Standard Class represents over 60% of volume and suffers a 57.3% delay rate.",
-            "Audited all 53 dataset fields: identified and eliminated obvious data leakage columns (such as 'Days for shipping (real)', 'Delivery Status', and post-dispatch carrier timestamps) which artificially inflate model accuracy while making models useless in production.",
-            "Restricted model feature space strictly to pre-dispatch attributes: customer location, order scheduling, product category, order volume, and historical fulfillment latency.",
+            "Decision: should an order be treated as high-risk before it leaves the warehouse?",
+            "The raw file has 180,519 order lines and 53 columns; 62,897 orders remain after removing cancelled and suspected-fraud orders.",
+            "57.3% of orders are late overall, but this varies by shipping mode: First Class 100%, Second Class 80%, Same Day 48%, Standard Class 40%.",
+            "Columns known only after the outcome, such as actual shipping days, delivery status and shipping date, were excluded from the features.",
           ],
         },
         {
-          title: "Feature Lineage & Temporal Validation",
+          title: "Results on Later Orders",
           table: {
-            headers: ["Feature Category", "Included Pre-Dispatch Signals", "Excluded Leakage Signals", "Operational Rationale"],
+            headers: ["Method", "PR-AUC", "ROC-AUC", "Net saving / order (assumed costs)"],
             rows: [
-              ["Temporal Timing", "Order hour, day of week, scheduled prep days", "Days for shipping (real), delivery date", "Prevents target leakage from recorded actual transit"],
-              ["Customer Geography", "State, market region, zip code cluster", "Customer delivery confirmation status", "Enforces geographical routing constraints before carrier pickup"],
-              ["Product & Cart", "Category ID, product price, item quantity", "Late delivery risk tag (synthetic label)", "Captures warehouse pick/pack handling complexity"],
-              ["Shipping Mode", "Selected shipping class (Standard Class focus)", "Actual carrier transit log", "Standard Class offers the highest intervention leverage"],
+              ["Rule: First & Second Class", "0.794", "0.724", "$3.23"],
+              ["Lookup table", "0.859", "0.777", "$5.61"],
+              ["Decision tree", "0.861", "0.780", "$5.60"],
+              ["Random forest", "0.858", "0.782", "$5.58"],
+              ["Gradient boosting", "0.860", "0.781", "$5.62"],
             ],
           },
         },
         {
-          title: "Asymmetric Cost-Weighted Decision Engine",
+          title: "Limits",
           bullets: [
-            "In commercial delivery operations, errors are fundamentally asymmetric: a False Negative (failing to detect an impending late delivery) causes customer churn, SLA penalties, and emergency re-shipments.",
-            "Conversely, a False Positive (inspecting or expediting an order that would have arrived on time) incurs only a minor carrier re-routing or audit labor cost.",
-            "Designed cost matrix weighting False Negatives at 5x to 10x the penalty of False Positives, shifting the operational decision threshold away from default 0.50.",
-            "Enabled dispatch supervisors to select operating points along the cost-tradeoff curve according to daily carrier capacity and warehouse staffing limits.",
+            "Within Standard and Second Class (79% of test orders), the models rank orders no better than chance (ROC-AUC about 0.47–0.52).",
+            "Delivery times in this dataset follow patterns that appear to be generated, so the findings need checking on real delivery records.",
+            "Savings come from the team's cost assumptions. The model was not deployed.",
           ],
         },
       ],
